@@ -1,0 +1,14 @@
+N=3 k=1: 1 partial pairings, rank mod 2 = 1 = tableaux count, rank mod 3, 5 and over Q = 1
+N=3 k=2: 2 partial pairings, rank mod 2 = 2 = tableaux count, rank mod 3, 5 and over Q = 2
+N=3 k=3: 4 partial pairings, rank mod 2 = 4 = tableaux count, rank mod 3, 5 and over Q = 4
+N=3 k=4: 10 partial pairings, rank mod 2 = 9 = tableaux count, rank mod 3, 5 and over Q = 10
+N=3 k=5: 26 partial pairings, rank mod 2 = 21 = tableaux count, rank mod 3, 5 and over Q = 26
+N=3 k=6: 76 partial pairings, rank mod 2 = 51 = tableaux count, rank mod 3, 5 and over Q = 71
+N=3 k=7: 232 partial pairings, rank mod 2 = 127 = tableaux count, rank mod 3, 5 and over Q = 197
+N=4 k=1: 1 partial pairings, rank mod 2 = 1 = tableaux count, rank mod 3, 5 and over Q = 1
+N=4 k=2: 2 partial pairings, rank mod 2 = 2 = tableaux count, rank mod 3, 5 and over Q = 2
+N=4 k=3: 4 partial pairings, rank mod 2 = 4 = tableaux count, rank mod 3, 5 and over Q = 4
+N=4 k=4: 10 partial pairings, rank mod 2 = 10 = tableaux count, rank mod 3, 5 and over Q = 10
+N=4 k=5: 26 partial pairings, rank mod 2 = 25 = tableaux count, rank mod 3, 5 and over Q = 26
+N=4 k=6: 76 partial pairings, rank mod 2 = 70 = tableaux count, rank mod 3, 5 and over Q = 76
+N=4 k=7: 232 partial pairings, rank mod 2 = 196 = tableaux count, rank mod 3, 5 and over Q = 232

@@ -1,0 +1,10 @@
+O_3 over F_2, k=1: fixed space of the group scheme has dimension 0, equal to the span of the pairings
+O_3 over F_2, k=2: fixed space of the group scheme has dimension 1, equal to the span of the pairings
+O_3 over F_2, k=3: fixed space of the group scheme has dimension 0, equal to the span of the pairings
+O_3 over F_2, k=4: fixed space of the group scheme has dimension 3, equal to the span of the pairings
+O_3 over F_2, k=5: fixed space of the group scheme has dimension 0, equal to the span of the pairings
+B_3 over F_2, k=1: fixed space of the group scheme has dimension 1, equal to the span of the partial pairings
+B_3 over F_2, k=2: fixed space of the group scheme has dimension 2, equal to the span of the partial pairings
+B_3 over F_2, k=3: fixed space of the group scheme has dimension 4, equal to the span of the partial pairings
+B_3 over F_2, k=4: fixed space of the group scheme has dimension 9, equal to the span of the partial pairings
+B_3 over F_2, k=5: fixed space of the group scheme has dimension 21, equal to the span of the partial pairings

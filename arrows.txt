@@ -1,0 +1,7 @@
+N=4, p=3, word ge: dim Q = 8, dim L = 4
+N=4, p=2, word gg: dim Q = 12, dim L = 12 = 4 c_0
+N=4, p=2, word geg: dim Q = 20, dim L = 8 = 4 c_1
+N=4, p=2, word geeg: dim Q = 28, dim L = 24 = 4 c_2
+N=4, p=2, word geeeg: dim Q = 36, dim L = 8 = 4 c_3
+N=4, p=2, word geeeeg: dim Q = 44, dim L = 24 = 4 c_4
+Quotient dimensions agree for all 30 words of lengths 1 to 4 on {g,e}, (N,p) = (4,3), (5,2), (5,5), (6,3)

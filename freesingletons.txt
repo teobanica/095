@@ -1,0 +1,3 @@
+C_4^+ in characteristic 2: the table of simple and quotient dimensions is confirmed
+Quotient and simple dimensions: 192 cases agree (N = 4, 5, 6, p = 2, 3, 5, all 4 families)
+C_3^+ in characteristic 3: the identity holds on all 70 noncrossing diagrams, and fails for T
