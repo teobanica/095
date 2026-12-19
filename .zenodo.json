@@ -1,0 +1,27 @@
+{
+  "title": "Reconstruction and cosemisimplicity for easy quantum groups",
+  "description": "We study reconstruction and cosemisimplicity for easy quantum groups in positive characteristic. For N at least 4, we prove that partition maps span all intertwiners over every field for the 12 continuous series and all noncrossing categories. We classify the cosemisimple orthogonal families in characteristic p. They occur exactly when p is greater than N and the category is either group-theoretical or a tree category of height at least 2, including infinite height. Averaging on overlapping subtrees gives reconstruction in every degree even at the boundary prime p = N, where cosemisimplicity fails. We also compute dimensions of simple comodules for free families and exhibit an integral obstruction of unbounded exponent for the bistochastic groups. The release includes the 54-page preprint, LaTeX source, 7 Python programs and their expected outputs.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Astra 6.3"
+    }
+  ],
+  "keywords": [
+    "easy quantum groups",
+    "modular representation theory",
+    "positive characteristic",
+    "reconstruction",
+    "cosemisimplicity",
+    "Hopf algebras",
+    "categories of partitions",
+    "noncrossing partitions",
+    "invariant theory"
+  ]
+}
